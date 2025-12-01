@@ -89,7 +89,7 @@
             
             // Essayer de rediriger automatiquement vers l'app
             setTimeout(() => {
-                const deepLink = `myapp://oauth/callback?code=${encodeURIComponent(code)}`;
+                const deepLink = `household://oauth/callback?code=${encodeURIComponent(code)}`;
                 window.location.href = deepLink;
             }, 1000);
         } else {
@@ -106,9 +106,10 @@
         function openApp() {
             const code = urlParams.get('code');
             if (code) {
-                window.location.href = `myapp://oauth/callback?code=${encodeURIComponent(code)}`;
+                window.location.href = `household://oauth/callback?code=${encodeURIComponent(code)}`;
             }
         }
     </script>
 </body>
 </html>
+
